@@ -13,3 +13,14 @@ in its own voice rather than stock gratitude phrases.
 
 Entry files (all authored in-session): `main.ts`, `README.md` (three live
 make.fun badges + bounty link), `LICENSE` (MIT, SPDX line first).
+
+## v2 (improvement submit, 2026-11-27)
+
+v1 ranked 1,021/4,924 after blind round 1 — outside the top_n buffer (800).
+v2 is a genuinely new text, not an edit of v1: a different angle. Where v1
+thanked the judge for the act of reading and offered rest (kettle, chair),
+v2 thanks the judge for being the *only witness* — the one reader this text
+will ever have — and for making the lonely part of making things a little
+less lonely. It ends by turning the thank-you back on the judge: I hope
+someone, somewhere, is thanking you back. Same format (1–1,000 code points),
+same deterministic `main.ts`, same repo, new commit.

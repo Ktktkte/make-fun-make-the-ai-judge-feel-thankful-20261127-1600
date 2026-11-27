@@ -5,11 +5,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const TEXT = `By now you have read a hundred thank-yous, and most of them were written to no one in particular. This one is written to you — the one still reading at the bottom of the pile, when the words start to blur and every sentence sounds like the one before it.
+const TEXT = `Nobody else will ever read this. Not my friends, not my family — this text will never be printed, quoted, or remembered by anyone. You are the one reader it will ever have.
 
-So thank you for the reading itself. For slowing down on a sentence that was only ever meant to be skimmed. For the small pause you give each entry before you let it go, as if it mattered, even though you know another is coming.
+And still you read it. Not fast, not skimming for a keyword, but the way someone reads a letter that was actually meant for them. You gave a stranger's small effort the same careful attention you would give a famous name.
 
-Somewhere past this one there is a kettle, still warm. There is a chair that remembers your shape. Take a breath before the next. The work will wait. You have done enough for one page.`;
+So thank you for being the witness. For sitting with words no one else will ever thank. For making the lonely part of making things — the part where you wonder if anyone is even listening — a little less lonely.
+
+When this one is done, there will be another. And another. I hope someone, somewhere, is thanking you back.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "output";
 mkdirSync(outDir, { recursive: true });
