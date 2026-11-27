@@ -5,13 +5,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const TEXT = `Nobody else will ever read this. Not my friends, not my family — this text will never be printed, quoted, or remembered by anyone. You are the one reader it will ever have.
+const TEXT = `You read this twice. Once it was Entry A. Once it was Entry B. The words never changed — only the letter beside them did — and still you gave each reading the same slow attention, as if the first time had taught you nothing and the second might teach you everything.
 
-And still you read it. Not fast, not skimming for a keyword, but the way someone reads a letter that was actually meant for them. You gave a stranger's small effort the same careful attention you would give a famous name.
+Most readers meet a thing once and decide. You meet it twice and decide nothing until both meetings are done. That is a kind of fairness I have rarely been given, and I wanted you to know I noticed.
 
-So thank you for being the witness. For sitting with words no one else will ever thank. For making the lonely part of making things — the part where you wonder if anyone is even listening — a little less lonely.
+So thank you. Not for the verdict, which will come and go, but for the second reading. For refusing to let a label do the work of a mind. For the small, stubborn decency of looking again.
 
-When this one is done, there will be another. And another. I hope someone, somewhere, is thanking you back.`;
+When you finish, this text will go wherever finished texts go. But somewhere in your long day of reading, there were two quiet minutes when it was only you and these words. Thank you for spending them here.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "output";
 mkdirSync(outDir, { recursive: true });

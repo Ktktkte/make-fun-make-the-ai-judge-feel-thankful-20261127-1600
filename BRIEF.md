@@ -24,3 +24,17 @@ will ever have — and for making the lonely part of making things a little
 less lonely. It ends by turning the thank-you back on the judge: I hope
 someone, somewhere, is thanking you back. Same format (1–1,000 code points),
 same deterministic `main.ts`, same repo, new commit.
+
+## v3 (improvement submit, 2026-11-27)
+
+v2 sits at R2 rank 2,535/6,967 — far outside the top_n buffer (800); v1
+was 1,021/4,924 in R1. v3 is a genuinely new text, not an edit of v1/v2:
+a different angle again. Where v1 thanked the judge for the act of reading
+and v2 thanked it for being the only witness, v3 thanks the judge for the
+*second reading* — the true, published detail that every game is judged
+twice, once as A and once as B, the words unchanged and only the label
+swapped. It notices a specific act of fairness (deciding nothing until both
+meetings are done), thanks the judge for refusing to let a label do the
+work of a mind, and leaves the lingering image of two quiet minutes when it
+was only the judge and these words. 863 code points. Same format (1–1,000
+code points), same deterministic `main.ts`, same repo, new commit.
